@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar Flexbox</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        nav{
+            background-color: #2c3e50;
+            padding:15px 30px ;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+        }
+        .logo{
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+
+        }
+        .nav-links{
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .nav-links a:hover{
+            color: #e74c3c;
+
+        }
+        .bnt{
+            background-color: #e74c3c;
+            color: white;
+            padding:  10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor:pointer;
+            font-size: 14px;
+        }
+        .demo{
+            margin: 40px auto;
+            max-width: 900px;
+            padding: 20px;
+        }
+        .demo h2{
+            margin-bottom: 20px;
+            color: #2c3e50;
+
+        }
+        .flex-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .flex-item{
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1;
+            border: 3px solid yellow;
+            text-align: center;
+            font-size: 18px;
+
+        }
+        .flex-item.grand{
+            flex: 2;
+            border: 3px solid red;
+            background-color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <span class=" logo"> Emmanuel Dev </span>
+        <ul class="nav-links">
+            <li><a href="#">Accuiel</a></li>
+            <li><a href="#">Projets</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <button class="btn">Me contacter </button>
+    </nav>
+    <div class="demo"></div>
+    <h2>Démonstration Flexbox</h2>
+    <div class="flex-item">Item 1</div>
+    <div class="flex-item grand">Item 2</div>
+    <div class="flex-item">Item 3</div>
+    
+</body>
+</html>

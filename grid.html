@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Grid</title>
+  <style>
+
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f5f5f5;
+        padding:  30px;
+    }
+    h1{
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 30px;
+    }
+    .grille{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    .carte{
+        background-color: white;
+        border-radius: 10px;
+        padding: 25px;
+        text-align: center;
+        border:  1px solid #ddd;
+        box-shadow: 0 2px 8px rgba(0, 0,0, 0.1 );
+    }
+    .carte .icone{
+        font-size: 40px;
+        margin-bottom: 15px;
+    }
+    .carte h3{
+        color: #2c3e50;
+        margin-bottom: 10px;
+        font-size: 18px;
+    }
+    .carte p{
+        color: #666;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .carte.large{
+        grid-column: span 2;
+        background-color: #2c3e50;
+        color: white;
+    }
+    .carte.carte.large h3{
+        color: white;
+        font-size: 22px;
+    }
+    .carte.carte.large p{
+        color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mes Compétences</h1>
+
+  <div class="grille">
+
+    <div class="carte">
+      <div class="icone">🌐</div>
+      <h3>HTML5</h3>
+      <p>Structure sémantique des pages web modernes.</p>
+    </div>
+
+    <div class="carte">
+      <div class="icone">🎨</div>
+      <h3>CSS3</h3>
+      <p>Mise en page avec Flexbox et Grid.</p>
+    </div>
+
+    <div class="carte">
+      <div class="icone">⚡</div>
+      <h3>JavaScript</h3>
+      <p>Interactivité et dynamisme côté client.</p>
+    </div>
+
+    <div class="carte large">
+      <div class="icone">🐘</div>
+      <h3>PHP & Laravel</h3>
+      <p>Développement backend solide avec PHP et le framework Laravel pour des applications web robustes.</p>
+    </div>
+
+    <div class="carte">
+      <div class="icone">🗄️</div>
+      <h3>MySQL</h3>
+      <p>Gestion de bases de données relationnelles.</p>
+    </div>
+
+    <div class="carte">
+      <div class="icone">☕</div>
+      <h3>Java</h3>
+      <p>Programmation orientée objet.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+LES BALISES SEMENTIQUES :
+
+<header> en tête de page pour les titres du site la navigation et les logos,(un peu comme la couverture d'un livre)     <header>
+											   					                                                                <h1> Mon blog Dev </h1>
+											  					                                                                <nav>….</nav>
+															                                                            </header>
+
+<nav> Menu de navigation contient les liens principaux du site,( comme le sommaire d'un livre)
+								
+
+<main> Contenue principal, c'est le cœur de la page
+<aside> Contenue secondaire, information complémentaire, pas essentielles au contenu principal. (un peu comme les notes qu'on met dans les marges lorsqu'on lit un livre)
+<footer> Pied de page, Contient les droits d'auteur, lien secondaires, contacts.(un peu comme l'arrière page d'un livre)

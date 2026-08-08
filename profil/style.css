@@ -1,0 +1,314 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #2c3e50;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: white;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #e74c3c;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(135deg, #2c3e50, #e74c3c);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.avatar {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* ===== BOUTON ===== */
+.btn {
+  background-color: #e74c3c;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  transition: background 0.3s;
+  display: inline-block;
+}
+
+.btn:hover {
+  background-color: #c0392b;
+}
+
+.hero .btn {
+  background-color: white;
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.hero .btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* ===== À PROPOS ===== */
+.apropos {
+  background-color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.apropos h2 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.apropos p {
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #555;
+}
+
+/* ===== COMPÉTENCES ===== */
+.competences {
+  padding: 60px 20px;
+}
+
+.competences h2 {
+  font-size: 28px;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.carte {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.carte:hover {
+  transform: translateY(-5px);
+}
+
+.carte .icone {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.carte h3 {
+  color: #2c3e50;
+  margin-bottom: 8px;
+  font-size: 17px;
+}
+
+.carte p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ===== PROJETS ===== */
+.projets {
+  background-color: white;
+  padding: 60px 20px;
+}
+
+.projets h2 {
+  font-size: 28px;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.projets-grille {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.projet-carte {
+  border: 2px solid #2c3e50;
+  border-radius: 10px;
+  padding: 25px;
+  transition: transform 0.3s;
+}
+
+.projet-carte:hover {
+  transform: translateY(-5px);
+}
+
+.projet-carte h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.projet-carte p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.tag {
+  background-color: #2c3e50;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.contact p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* ===== RESPONSIVE TABLETTE ===== */
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+
+  .grille {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projets-grille {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* ===== RESPONSIVE MOBILE ===== */
+@media (max-width: 480px) {
+
+  .header-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 50px 15px;
+  }
+
+  .hero h1 {
+    font-size: 20px;
+  }
+
+  .avatar {
+    font-size: 60px;
+  }
+
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
+}
