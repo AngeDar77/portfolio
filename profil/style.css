@@ -312,3 +312,32 @@ footer {
   }
 
 }
+/* ===== FORMULAIRE ===== */
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 30px auto 0;
+}
+
+.formulaire input,
+.formulaire textarea {
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.formulaire input:focus,
+.formulaire textarea:focus {
+  border-color: #2c3e50;
+}
+
+.formulaire .btn {
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
